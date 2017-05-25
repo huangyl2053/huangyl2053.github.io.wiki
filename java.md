@@ -1,1 +1,1 @@
-- [java环境配置](https://github.com/huangyl2053/huangyl2053.github.io/issues/4)
+- [java环境配置](java环境配置)
